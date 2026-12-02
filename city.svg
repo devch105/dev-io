@@ -3292,6 +3292,15 @@
         
             <g>
                 
+        <polygon points="964,546.5 980,554.5 980,566 964,558" fill="#39b25a" stroke="rgba(0,0,0,0.3)" stroke-width="0.5" />
+        <polygon points="980,554.5 996,546.5 996,558 980,566" fill="#319f50" stroke="rgba(0,0,0,0.3)" stroke-width="0.5" />
+        <polygon points="980,538.5 996,546.5 980,554.5 964,546.5" fill="#40c463" stroke="rgba(0,0,0,0.3)" stroke-width="0.5" />
+        
+    
+            </g>
+        
+            <g>
+                
         <polygon points="864,566 880,574 880,576 864,568" fill="#e1e4e8" stroke="rgba(0,0,0,0.3)" stroke-width="0.5" />
         <polygon points="880,574 896,566 896,568 880,576" fill="#d1d5da" stroke="rgba(0,0,0,0.3)" stroke-width="0.5" />
         <polygon points="880,558 896,566 880,574 864,566" fill="#ebedf0" stroke="rgba(0,0,0,0.3)" stroke-width="0.5" />
